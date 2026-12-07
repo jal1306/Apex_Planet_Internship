@@ -1,0 +1,5 @@
+timestamp,ip,endpoint,event,status
+2026-12-06 10:15:10,192.0.2.25,/login,"GET /login?user=admin UNION SELECT password FROM users",Investigation Required
+2026-12-06 10:15:12,192.0.2.25,/login,"Repeated suspicious request with OR 1=1",Alert Generated
+2026-12-06 10:16:00,192.0.2.30,/search,"Normal search request",OK
+2026-12-06 10:17:05,192.0.2.40,/comment,"<script>alert(1)</script>",Review
